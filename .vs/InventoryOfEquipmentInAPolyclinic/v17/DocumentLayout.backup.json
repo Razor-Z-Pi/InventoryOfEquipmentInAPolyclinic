@@ -3,24 +3,180 @@
   "WorkspaceRootPath": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109151818_InitialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20261109151818_InitialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\equipmentdisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\equipmentdisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\inventoryview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\inventoryview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\inventoryview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\inventoryview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\writeoffsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\writeoffsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\writeoffsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\writeoffsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\suppliersview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\suppliersview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\suppliersview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\suppliersview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\repairsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\repairsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\repairsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\repairsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\contractsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\contractsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\contractsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\contractsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\consumablesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\consumablesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\consumablesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\consumablesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\services\\services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:services\\services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\services\\configservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:services\\configservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\services\\backupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:services\\backupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\services\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:services\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\cabinet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\cabinet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\viewmodels\\suppliersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:viewmodels\\suppliersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\consumable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\consumable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\defectivesupply.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\defectivesupply.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\warehouseitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\warehouseitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\inventorystatement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\inventorystatement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\writeoff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\writeoff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\repair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\repair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\equipmenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\equipmenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\equipmentview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\equipmentview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\dictionariesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\dictionariesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\dictionariesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\dictionariesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\cabinet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\cabinet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109151101_AddDefaultUsers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -35,44 +191,16 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20261109144826_AddNormalizedSchema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109144336_AddNormalizedSchema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20261109144336_AddNormalizedSchema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\services\\services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:services\\services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\services\\backupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:services\\backupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\inventoryofequipmentinapolyclinic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:inventoryofequipmentinapolyclinic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\equipmentdisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\equipmentdisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\equipmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -107,14 +235,6 @@
       "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:settingswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -123,20 +243,8 @@
       "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\statisticsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -159,20 +267,8 @@
       "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\equipmentview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\dictionariesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\dictionariesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\views\\dictionariesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:views\\dictionariesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\services\\configservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:services\\configservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:models\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\inventoryofequipmentinapolyclinic\\migrations\\20261109151818_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{154F11E8-F386-429C-933A-571DA22EE7B3}|InventoryOfEquipmentInAPolyclinic.csproj|solutionrelative:migrations\\20261109151818_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -182,37 +278,314 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "20261109151818_InitialMigration.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109151818_InitialMigration.cs",
-              "RelativeDocumentMoniker": "Migrations\\20261109151818_InitialMigration.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109151818_InitialMigration.cs",
-              "RelativeToolTip": "Migrations\\20261109151818_InitialMigration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "InventoryView.xaml.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\InventoryView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\InventoryView.xaml.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\InventoryView.xaml.cs",
+              "RelativeToolTip": "Views\\InventoryView.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T15:18:19.246Z",
+              "WhenOpened": "2026-12-01T17:06:14.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InventoryView.xaml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\InventoryView.xaml",
+              "RelativeDocumentMoniker": "Views\\InventoryView.xaml",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\InventoryView.xaml",
+              "RelativeToolTip": "Views\\InventoryView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-01T17:06:10.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WriteOffsView.xaml.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\WriteOffsView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\WriteOffsView.xaml.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\WriteOffsView.xaml.cs",
+              "RelativeToolTip": "Views\\WriteOffsView.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:06:03.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WriteOffsView.xaml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\WriteOffsView.xaml",
+              "RelativeDocumentMoniker": "Views\\WriteOffsView.xaml",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\WriteOffsView.xaml",
+              "RelativeToolTip": "Views\\WriteOffsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-01T17:05:59.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RepairsView.xaml.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\RepairsView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\RepairsView.xaml.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\RepairsView.xaml.cs",
+              "RelativeToolTip": "Views\\RepairsView.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:05:45.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RepairsView.xaml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\RepairsView.xaml",
+              "RelativeDocumentMoniker": "Views\\RepairsView.xaml",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\RepairsView.xaml",
+              "RelativeToolTip": "Views\\RepairsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-01T17:05:40.272Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Cabinet.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Cabinet.cs",
-              "RelativeDocumentMoniker": "Models\\Cabinet.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Cabinet.cs",
-              "RelativeToolTip": "Models\\Cabinet.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T14:22:01.273Z",
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-05T10:51:26.984Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
+              "Title": "Equipment.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Equipment.cs",
+              "RelativeDocumentMoniker": "Models\\Equipment.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Equipment.cs",
+              "RelativeToolTip": "Models\\Equipment.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T14:25:24.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EquipmentDisplay.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\EquipmentDisplay.cs",
+              "RelativeDocumentMoniker": "Models\\EquipmentDisplay.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\EquipmentDisplay.cs",
+              "RelativeToolTip": "Models\\EquipmentDisplay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T14:38:18.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ContractsView.xaml.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\ContractsView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ContractsView.xaml.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\ContractsView.xaml.cs",
+              "RelativeToolTip": "Views\\ContractsView.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:05:34.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ContractsView.xaml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\ContractsView.xaml",
+              "RelativeDocumentMoniker": "Views\\ContractsView.xaml",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\ContractsView.xaml",
+              "RelativeToolTip": "Views\\ContractsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-01T17:05:28.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ConsumablesView.xaml.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\ConsumablesView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ConsumablesView.xaml.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\ConsumablesView.xaml.cs",
+              "RelativeToolTip": "Views\\ConsumablesView.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:05:20.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ConsumablesView.xaml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\ConsumablesView.xaml",
+              "RelativeDocumentMoniker": "Views\\ConsumablesView.xaml",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\ConsumablesView.xaml",
+              "RelativeToolTip": "Views\\ConsumablesView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-01T17:04:59.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAHADAAAAAAAAAAAqwH8DAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T10:53:57.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SuppliersView.xaml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\SuppliersView.xaml",
+              "RelativeDocumentMoniker": "Views\\SuppliersView.xaml",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\SuppliersView.xaml",
+              "RelativeToolTip": "Views\\SuppliersView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-22T16:31:07.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SuppliersView.xaml.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\SuppliersView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\SuppliersView.xaml.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\SuppliersView.xaml.cs",
+              "RelativeToolTip": "Views\\SuppliersView.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:31:54.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Services.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\Services.cs",
+              "RelativeDocumentMoniker": "Services\\Services.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\Services.cs",
+              "RelativeToolTip": "Services\\Services.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T15:06:31.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PdfService.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\PdfService.cs",
+              "RelativeDocumentMoniker": "Services\\PdfService.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\PdfService.cs",
+              "RelativeToolTip": "Services\\PdfService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T11:24:12.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BackupService.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\BackupService.cs",
+              "RelativeDocumentMoniker": "Services\\BackupService.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\BackupService.cs",
+              "RelativeToolTip": "Services\\BackupService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwBsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T11:11:46.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\AuditLog.cs",
+              "RelativeDocumentMoniker": "Models\\AuditLog.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\AuditLog.cs",
+              "RelativeToolTip": "Models\\AuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T15:04:39.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Services\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Services\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAANIAAAAAAAAAAAAYwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T11:15:35.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ConfigService.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\ConfigService.cs",
+              "RelativeDocumentMoniker": "Services\\ConfigService.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\ConfigService.cs",
+              "RelativeToolTip": "Services\\ConfigService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwBIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T11:14:57.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SuppliersViewModel.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\ViewModels\\SuppliersViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\SuppliersViewModel.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\ViewModels\\SuppliersViewModel.cs",
+              "RelativeToolTip": "ViewModels\\SuppliersViewModel.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAuwGIAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:30:13.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T10:50:51.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
               "Title": "Employee.cs",
               "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Employee.cs",
               "RelativeDocumentMoniker": "Models\\Employee.cs",
@@ -220,12 +593,167 @@
               "RelativeToolTip": "Models\\Employee.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T14:24:49.398Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-09T14:24:49.398Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 25,
+              "Title": "Consumable.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Consumable.cs",
+              "RelativeDocumentMoniker": "Models\\Consumable.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Consumable.cs",
+              "RelativeToolTip": "Models\\Consumable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:53:55.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DefectiveSupply.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\DefectiveSupply.cs",
+              "RelativeDocumentMoniker": "Models\\DefectiveSupply.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\DefectiveSupply.cs",
+              "RelativeToolTip": "Models\\DefectiveSupply.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:15:28.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Report.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Report.cs",
+              "RelativeDocumentMoniker": "Models\\Report.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Report.cs",
+              "RelativeToolTip": "Models\\Report.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:15:04.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "WarehouseItem.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\WarehouseItem.cs",
+              "RelativeDocumentMoniker": "Models\\WarehouseItem.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\WarehouseItem.cs",
+              "RelativeToolTip": "Models\\WarehouseItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:55:42.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "InventoryStatement.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\InventoryStatement.cs",
+              "RelativeDocumentMoniker": "Models\\InventoryStatement.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\InventoryStatement.cs",
+              "RelativeToolTip": "Models\\InventoryStatement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:55:00.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Inventory.cs",
+              "RelativeDocumentMoniker": "Models\\Inventory.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Inventory.cs",
+              "RelativeToolTip": "Models\\Inventory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:54:41.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "WriteOff.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\WriteOff.cs",
+              "RelativeDocumentMoniker": "Models\\WriteOff.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\WriteOff.cs",
+              "RelativeToolTip": "Models\\WriteOff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:54:19.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Repair.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Repair.cs",
+              "RelativeDocumentMoniker": "Models\\Repair.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Repair.cs",
+              "RelativeToolTip": "Models\\Repair.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:53:29.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Contract.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Contract.cs",
+              "RelativeDocumentMoniker": "Models\\Contract.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Contract.cs",
+              "RelativeToolTip": "Models\\Contract.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:53:02.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "Models\\Supplier.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Supplier.cs",
+              "RelativeToolTip": "Models\\Supplier.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:52:35.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Manufacturer.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Manufacturer.cs",
+              "RelativeDocumentMoniker": "Models\\Manufacturer.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Manufacturer.cs",
+              "RelativeToolTip": "Models\\Manufacturer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:52:08.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EquipmentType.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\EquipmentType.cs",
+              "RelativeDocumentMoniker": "Models\\EquipmentType.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\EquipmentType.cs",
+              "RelativeToolTip": "Models\\EquipmentType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:51:22.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DictionariesView.xaml.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\DictionariesView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\DictionariesView.xaml.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\DictionariesView.xaml.cs",
+              "RelativeToolTip": "Views\\DictionariesView.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T15:08:06.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
               "Title": "EquipmentView.xaml",
               "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\EquipmentView.xaml",
               "RelativeDocumentMoniker": "Views\\EquipmentView.xaml",
@@ -237,438 +765,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "20261109151101_AddDefaultUsers.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109151101_AddDefaultUsers.cs",
-              "RelativeDocumentMoniker": "Migrations\\20261109151101_AddDefaultUsers.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109151101_AddDefaultUsers.cs",
-              "RelativeToolTip": "Migrations\\20261109151101_AddDefaultUsers.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T15:11:02.014Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "20261109150836_FixEmployeePositionFK.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109150836_FixEmployeePositionFK.cs",
-              "RelativeDocumentMoniker": "Migrations\\20261109150836_FixEmployeePositionFK.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109150836_FixEmployeePositionFK.cs",
-              "RelativeToolTip": "Migrations\\20261109150836_FixEmployeePositionFK.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T15:08:36.761Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "Services\\Data\\AppDbContext.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "Services\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAgwD4AAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T11:15:35.913Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Services.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\Services.cs",
-              "RelativeDocumentMoniker": "Services\\Services.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\Services.cs",
-              "RelativeToolTip": "Services\\Services.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAQwC0AAABvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T15:06:31.178Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "PdfService.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\PdfService.cs",
-              "RelativeDocumentMoniker": "Services\\PdfService.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\PdfService.cs",
-              "RelativeToolTip": "Services\\PdfService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T11:24:12.839Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MainViewModel.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\ViewModels\\MainViewModel.cs",
-              "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\ViewModels\\MainViewModel.cs",
-              "RelativeToolTip": "ViewModels\\MainViewModel.cs",
-              "ViewState": "AgIAAIYAAAAAAAAAAADwv5gAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T10:53:57.618Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "InventoryOfEquipmentInAPolyclinic.csproj",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\InventoryOfEquipmentInAPolyclinic.csproj",
-              "RelativeDocumentMoniker": "InventoryOfEquipmentInAPolyclinic.csproj",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\InventoryOfEquipmentInAPolyclinic.csproj",
-              "RelativeToolTip": "InventoryOfEquipmentInAPolyclinic.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-05T10:50:10.154Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "20261109144826_AddNormalizedSchema.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109144826_AddNormalizedSchema.cs",
-              "RelativeDocumentMoniker": "Migrations\\20261109144826_AddNormalizedSchema.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109144826_AddNormalizedSchema.cs",
-              "RelativeToolTip": "Migrations\\20261109144826_AddNormalizedSchema.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T14:48:26.786Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "BackupService.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\BackupService.cs",
-              "RelativeDocumentMoniker": "Services\\BackupService.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\BackupService.cs",
-              "RelativeToolTip": "Services\\BackupService.cs",
-              "ViewState": "AgIAADIAAAAAAAAAAAAswD0AAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T11:11:46.332Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Department.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Department.cs",
-              "RelativeDocumentMoniker": "Models\\Department.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Department.cs",
-              "RelativeToolTip": "Models\\Department.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T14:24:18.567Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Equipment.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Equipment.cs",
-              "RelativeDocumentMoniker": "Models\\Equipment.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Equipment.cs",
-              "RelativeToolTip": "Models\\Equipment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T14:25:24.1Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "20261109144336_AddNormalizedSchema.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109144336_AddNormalizedSchema.cs",
-              "RelativeDocumentMoniker": "Migrations\\20261109144336_AddNormalizedSchema.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109144336_AddNormalizedSchema.cs",
-              "RelativeToolTip": "Migrations\\20261109144336_AddNormalizedSchema.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T14:43:37.328Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Models.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Models.cs",
-              "RelativeDocumentMoniker": "Models\\Models.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Models.cs",
-              "RelativeToolTip": "Models\\Models.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T15:04:49.181Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "EquipmentDisplay.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\EquipmentDisplay.cs",
-              "RelativeDocumentMoniker": "Models\\EquipmentDisplay.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\EquipmentDisplay.cs",
-              "RelativeToolTip": "Models\\EquipmentDisplay.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T14:38:18.613Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "EquipmentStatus.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\EquipmentStatus.cs",
-              "RelativeDocumentMoniker": "Models\\EquipmentStatus.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\EquipmentStatus.cs",
-              "RelativeToolTip": "Models\\EquipmentStatus.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T14:22:57.729Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "AssemblyInfo.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\AssemblyInfo.cs",
-              "RelativeDocumentMoniker": "AssemblyInfo.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\AssemblyInfo.cs",
-              "RelativeToolTip": "AssemblyInfo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T15:09:29.7Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "Building.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Building.cs",
-              "RelativeDocumentMoniker": "Models\\Building.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Building.cs",
-              "RelativeToolTip": "Models\\Building.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T14:21:17.294Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Position.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Position.cs",
-              "RelativeDocumentMoniker": "Models\\Position.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Position.cs",
-              "RelativeToolTip": "Models\\Position.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T14:23:41.89Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "User.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\User.cs",
-              "RelativeDocumentMoniker": "Models\\User.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\User.cs",
-              "RelativeToolTip": "Models\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T15:04:57.959Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Maintenance.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Maintenance.cs",
-              "RelativeDocumentMoniker": "Models\\Maintenance.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Maintenance.cs",
-              "RelativeToolTip": "Models\\Maintenance.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-09T14:25:49.491Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "LoginWindow.xaml",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\LoginWindow.xaml",
-              "RelativeDocumentMoniker": "LoginWindow.xaml",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\LoginWindow.xaml",
-              "RelativeToolTip": "LoginWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-05T15:09:42.635Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "LoginWindow.xaml.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\LoginWindow.xaml.cs",
-              "RelativeDocumentMoniker": "LoginWindow.xaml.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\LoginWindow.xaml.cs",
-              "RelativeToolTip": "LoginWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T15:09:46.786Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 39,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\App.xaml.cs",
               "RelativeDocumentMoniker": "App.xaml.cs",
               "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\App.xaml.cs",
               "RelativeToolTip": "App.xaml.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwCgAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-05T15:09:20.131Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "StatisticsView.xaml",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\StatisticsView.xaml",
-              "RelativeDocumentMoniker": "Views\\StatisticsView.xaml",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\StatisticsView.xaml",
-              "RelativeToolTip": "Views\\StatisticsView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-05T15:08:31.239Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\MainWindow.xaml.cs",
-              "RelativeToolTip": "MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T10:50:51.551Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\MainWindow.xaml",
-              "RelativeToolTip": "MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-05T10:51:26.984Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "SettingsWindow.xaml",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\SettingsWindow.xaml",
-              "RelativeDocumentMoniker": "SettingsWindow.xaml",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\SettingsWindow.xaml",
-              "RelativeToolTip": "SettingsWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-05T11:17:24.677Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "SettingsWindow.xaml.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\SettingsWindow.xaml.cs",
-              "RelativeDocumentMoniker": "SettingsWindow.xaml.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\SettingsWindow.xaml.cs",
-              "RelativeToolTip": "SettingsWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAABXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T11:18:06.181Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "README.md",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\README.md",
-              "RelativeDocumentMoniker": "README.md",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\README.md",
-              "RelativeToolTip": "README.md",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAAAcAAADmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2026-11-05T11:33:42.458Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "StatisticsView.xaml.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\StatisticsView.xaml.cs",
-              "RelativeDocumentMoniker": "Views\\StatisticsView.xaml.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\StatisticsView.xaml.cs",
-              "RelativeToolTip": "Views\\StatisticsView.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T15:08:29.353Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "LogView.xaml.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\LogView.xaml.cs",
-              "RelativeDocumentMoniker": "Views\\LogView.xaml.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\LogView.xaml.cs",
-              "RelativeToolTip": "Views\\LogView.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T15:08:26.126Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "LogView.xaml",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\LogView.xaml",
-              "RelativeDocumentMoniker": "Views\\LogView.xaml",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\LogView.xaml",
-              "RelativeToolTip": "Views\\LogView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-05T15:08:23.137Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 38,
-              "Title": "EquipmentView.xaml.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\EquipmentView.xaml.cs",
-              "RelativeDocumentMoniker": "Views\\EquipmentView.xaml.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\EquipmentView.xaml.cs",
-              "RelativeToolTip": "Views\\EquipmentView.xaml.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T15:08:16.318Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "DictionariesView.xaml.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\DictionariesView.xaml.cs",
-              "RelativeDocumentMoniker": "Views\\DictionariesView.xaml.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\DictionariesView.xaml.cs",
-              "RelativeToolTip": "Views\\DictionariesView.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T15:08:06.301Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-05T11:20:44.19Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
               "Title": "App.xaml",
               "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\App.xaml",
               "RelativeDocumentMoniker": "App.xaml",
@@ -680,31 +789,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "ConfigService.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\ConfigService.cs",
-              "RelativeDocumentMoniker": "Services\\ConfigService.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Services\\ConfigService.cs",
-              "RelativeToolTip": "Services\\ConfigService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAQAAAAAAAAAA==",
+              "DocumentIndex": 37,
+              "Title": "Models.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Models.cs",
+              "RelativeDocumentMoniker": "Models\\Models.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Models.cs",
+              "RelativeToolTip": "Models\\Models.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T11:14:57.234Z"
+              "WhenOpened": "2026-11-05T15:04:49.181Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 42,
-              "Title": "AuditLog.cs",
-              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\AuditLog.cs",
-              "RelativeDocumentMoniker": "Models\\AuditLog.cs",
-              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\AuditLog.cs",
-              "RelativeToolTip": "Models\\AuditLog.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-05T15:04:39.838Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
               "Title": "DictionariesView.xaml",
               "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\DictionariesView.xaml",
               "RelativeDocumentMoniker": "Views\\DictionariesView.xaml",
@@ -712,6 +809,290 @@
               "RelativeToolTip": "Views\\DictionariesView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-11-05T12:23:17.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "20261109151818_InitialMigration.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109151818_InitialMigration.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261109151818_InitialMigration.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109151818_InitialMigration.cs",
+              "RelativeToolTip": "Migrations\\20261109151818_InitialMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T15:18:19.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20261109150836_FixEmployeePositionFK.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109150836_FixEmployeePositionFK.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261109150836_FixEmployeePositionFK.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109150836_FixEmployeePositionFK.cs",
+              "RelativeToolTip": "Migrations\\20261109150836_FixEmployeePositionFK.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T15:08:36.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20261109151101_AddDefaultUsers.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109151101_AddDefaultUsers.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261109151101_AddDefaultUsers.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109151101_AddDefaultUsers.cs",
+              "RelativeToolTip": "Migrations\\20261109151101_AddDefaultUsers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T15:11:02.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Cabinet.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Cabinet.cs",
+              "RelativeDocumentMoniker": "Models\\Cabinet.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Cabinet.cs",
+              "RelativeToolTip": "Models\\Cabinet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T14:22:01.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "InventoryOfEquipmentInAPolyclinic.csproj",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\InventoryOfEquipmentInAPolyclinic.csproj",
+              "RelativeDocumentMoniker": "InventoryOfEquipmentInAPolyclinic.csproj",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\InventoryOfEquipmentInAPolyclinic.csproj",
+              "RelativeToolTip": "InventoryOfEquipmentInAPolyclinic.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-05T10:50:10.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "20261109144826_AddNormalizedSchema.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109144826_AddNormalizedSchema.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261109144826_AddNormalizedSchema.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109144826_AddNormalizedSchema.cs",
+              "RelativeToolTip": "Migrations\\20261109144826_AddNormalizedSchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T14:48:26.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "Models\\Department.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Department.cs",
+              "RelativeToolTip": "Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T14:24:18.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20261109144336_AddNormalizedSchema.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109144336_AddNormalizedSchema.cs",
+              "RelativeDocumentMoniker": "Migrations\\20261109144336_AddNormalizedSchema.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Migrations\\20261109144336_AddNormalizedSchema.cs",
+              "RelativeToolTip": "Migrations\\20261109144336_AddNormalizedSchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T14:43:37.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "EquipmentStatus.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\EquipmentStatus.cs",
+              "RelativeDocumentMoniker": "Models\\EquipmentStatus.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\EquipmentStatus.cs",
+              "RelativeToolTip": "Models\\EquipmentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T14:22:57.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "AssemblyInfo.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\AssemblyInfo.cs",
+              "RelativeToolTip": "AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T15:09:29.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Building.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Building.cs",
+              "RelativeDocumentMoniker": "Models\\Building.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Building.cs",
+              "RelativeToolTip": "Models\\Building.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T14:21:17.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Position.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Position.cs",
+              "RelativeDocumentMoniker": "Models\\Position.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Position.cs",
+              "RelativeToolTip": "Models\\Position.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T14:23:41.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T15:04:57.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Maintenance.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Maintenance.cs",
+              "RelativeDocumentMoniker": "Models\\Maintenance.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Models\\Maintenance.cs",
+              "RelativeToolTip": "Models\\Maintenance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T14:25:49.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "LoginWindow.xaml",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\LoginWindow.xaml",
+              "RelativeToolTip": "LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-05T15:09:42.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LoginWindow.xaml.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T15:09:46.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "StatisticsView.xaml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\StatisticsView.xaml",
+              "RelativeDocumentMoniker": "Views\\StatisticsView.xaml",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\StatisticsView.xaml",
+              "RelativeToolTip": "Views\\StatisticsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-05T15:08:31.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "SettingsWindow.xaml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\SettingsWindow.xaml",
+              "RelativeDocumentMoniker": "SettingsWindow.xaml",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\SettingsWindow.xaml",
+              "RelativeToolTip": "SettingsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-05T11:17:24.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "SettingsWindow.xaml.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\SettingsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "SettingsWindow.xaml.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\SettingsWindow.xaml.cs",
+              "RelativeToolTip": "SettingsWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T11:18:06.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAcAAADmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-11-05T11:33:42.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "StatisticsView.xaml.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\StatisticsView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\StatisticsView.xaml.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\StatisticsView.xaml.cs",
+              "RelativeToolTip": "Views\\StatisticsView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T15:08:29.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "LogView.xaml.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\LogView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\LogView.xaml.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\LogView.xaml.cs",
+              "RelativeToolTip": "Views\\LogView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T15:08:26.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "LogView.xaml",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\LogView.xaml",
+              "RelativeDocumentMoniker": "Views\\LogView.xaml",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\LogView.xaml",
+              "RelativeToolTip": "Views\\LogView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-05T15:08:23.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "EquipmentView.xaml.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\EquipmentView.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\EquipmentView.xaml.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\InventoryOfEquipmentInAPolyclinic\\Views\\EquipmentView.xaml.cs",
+              "RelativeToolTip": "Views\\EquipmentView.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T15:08:16.318Z"
             }
           ]
         }

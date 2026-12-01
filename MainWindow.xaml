@@ -53,6 +53,27 @@
             <TabItem Header="Журнал" Visibility="{Binding IsAdmin, Converter={StaticResource BooleanToVisibilityConverter}}">
                 <views:LogView DataContext="{Binding}"/>
             </TabItem>
+            <TabItem Header="Поставщики">
+                <views:SuppliersView DataContext="{Binding SuppliersVm}"/>
+            </TabItem>
+            <TabItem Header="Договоры">
+                <views:ContractsView DataContext="{Binding ContractsVm}"/>
+            </TabItem>
+            <TabItem Header="Расходники">
+                <views:ConsumablesView DataContext="{Binding ConsumablesVm}"/>
+            </TabItem>
+            <TabItem Header="Ремонты">
+                <views:RepairsView DataContext="{Binding RepairsVm}"/>
+            </TabItem>
+            <TabItem Header="Склад">
+                <views:WarehouseView DataContext="{Binding WarehouseVm}"/>
+            </TabItem>
+            <TabItem Header="Списание">
+                <views:WriteOffsView DataContext="{Binding WriteOffsVm}"/>
+            </TabItem>
+            <TabItem Header="Инвентаризация">
+                <views:InventoryView DataContext="{Binding InventoryVm}"/>
+            </TabItem>
         </TabControl>
 
         <Border Grid.RowSpan="2" Background="#2ECC71" CornerRadius="5" Padding="15,10" 

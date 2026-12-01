@@ -16,12 +16,12 @@ namespace InventoryOfEquipmentInAPolyclinic.Models
         public string CabinetName { get; set; } = string.Empty;
         public string EmployeeName { get; set; } = string.Empty;
 
-        // Оставляем оригинальный объект для удаления/редактирования
-        public Equipment OriginalEquipment { get; set; }
+        public Equipment? OriginalEquipment { get; set; }
 
         public DateTime CommissionDate { get; set; }
         public int ServiceLife { get; set; }
 
+        // Вычисляемые свойства (только для чтения)
         public DateTime ExpirationDate => CommissionDate.AddYears(ServiceLife);
 
         public string LifeStatus

@@ -52,11 +52,11 @@ namespace InventoryOfEquipmentInAPolyclinic.Services
             Employees.Add(new Employee { Id = 4, FullName = "Глухарев Акакий Иоанович", PositionId = 4, DepartmentId = 4 });
 
             // Оборудование
-            Equipments.Add(new Equipment { Id = 1, Name = "Аппарат УЗИ", Model = "Mindray DC-70", SerialNumber = "SN-MD-874512", ReleaseDate = new DateTime(2021, 03, 15), CommissionDate = new DateTime(2021, 05, 10), ServiceLife = 10, StatusId = 1, CabinetId = 1, EmployeeId = 1 });
-            Equipments.Add(new Equipment { Id = 2, Name = "Электрокардиограф", Model = "SCHILLER CARDIODIT AT-102", SerialNumber = "SN-SHD-20026", ReleaseDate = new DateTime(2019, 11, 22), CommissionDate = new DateTime(2020, 01, 15), ServiceLife = 8, StatusId = 1, CabinetId = 1, EmployeeId = 2 });
-            Equipments.Add(new Equipment { Id = 3, Name = "Тонометр", Model = "Omron M3 Comfort", SerialNumber = "SN-SX-84892", ReleaseDate = new DateTime(2022, 07, 08), CommissionDate = new DateTime(2022, 08, 20), ServiceLife = 5, StatusId = 1, CabinetId = 2, EmployeeId = 3 });
-            Equipments.Add(new Equipment { Id = 4, Name = "Компьютер рабочий", Model = "HP ProDesk 400 G7", SerialNumber = "SN-DF-02982", ReleaseDate = new DateTime(2023, 02, 23), CommissionDate = new DateTime(2023, 12, 22), ServiceLife = 5, StatusId = 2, CabinetId = 1, EmployeeId = 2 });
-            Equipments.Add(new Equipment { Id = 5, Name = "Дефибриллятор", Model = "ZOLL R Series", SerialNumber = "SN-SM-37828", ReleaseDate = new DateTime(2017, 10, 27), CommissionDate = new DateTime(2018, 09, 01), ServiceLife = 10, StatusId = 1, CabinetId = 3, EmployeeId = 1 });
+            Equipments.Add(new Equipment { Id = 1, Nazvanie = "Аппарат УЗИ", Model = "Mindray DC-70", SeriyniyNomer = "SN-MD-874512", DataVypuska = new DateTime(2021, 03, 15), DataVvoda = new DateTime(2021, 05, 10), SrokSluzhby = 10, StatusId = 1, MestoId = 1, OtvetstvennyyId = 1 });
+            Equipments.Add(new Equipment { Id = 2, Nazvanie = "Электрокардиограф", Model = "SCHILLER CARDIODIT AT-102", SeriyniyNomer = "SN-SHD-20026", DataVypuska = new DateTime(2019, 11, 22), DataVvoda = new DateTime(2020, 01, 15), SrokSluzhby = 8, StatusId = 1, MestoId = 1, OtvetstvennyyId = 2 });
+            Equipments.Add(new Equipment { Id = 3, Nazvanie = "Тонометр", Model = "Omron M3 Comfort", SeriyniyNomer = "SN-SX-84892", DataVypuska = new DateTime(2022, 07, 08), DataVvoda = new DateTime(2022, 08, 20), SrokSluzhby = 5, StatusId = 1, MestoId = 2, OtvetstvennyyId = 3 });
+            Equipments.Add(new Equipment { Id = 4, Nazvanie = "Компьютер рабочий", Model = "HP ProDesk 400 G7", SeriyniyNomer = "SN-DF-02982", DataVypuska = new DateTime(2023, 02, 23), DataVvoda = new DateTime(2023, 12, 22), SrokSluzhby = 5, StatusId = 2, MestoId = 1, OtvetstvennyyId = 2 });
+            Equipments.Add(new Equipment { Id = 5, Nazvanie = "Дефибриллятор", Model = "ZOLL R Series", SeriyniyNomer = "SN-SM-37828", DataVypuska = new DateTime(2017, 10, 27), DataVvoda = new DateTime(2018, 09, 01), SrokSluzhby = 10, StatusId = 1, MestoId = 3, OtvetstvennyyId = 1 });
         }
     }
 }

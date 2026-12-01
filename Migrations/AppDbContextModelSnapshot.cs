@@ -144,6 +144,99 @@ namespace InventoryOfEquipmentInAPolyclinic.Migrations
                         });
                 });
 
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Consumable", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("EdinicaIzmereniya")
+                        .HasColumnType("longtext");
+
+                    b.Property<int?>("MinOstatok")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Nazvanie")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<int?>("Oststok")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("PostavshhikId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("PostavshhikId");
+
+                    b.ToTable("Consumables");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Contract", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("DataDogovora")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("NomerDogovora")
+                        .HasColumnType("longtext");
+
+                    b.Property<int>("PostavshhikId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime?>("SrokDeystviya")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<decimal>("Summa")
+                        .HasColumnType("decimal(65,30)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("PostavshhikId");
+
+                    b.ToTable("Contracts");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.DefectiveSupply", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime?>("Data")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int?>("Kolichestvo")
+                        .HasColumnType("int");
+
+                    b.Property<int>("OborudovanieId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("PostavshhikId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Prichina")
+                        .HasColumnType("longtext");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("OborudovanieId");
+
+                    b.HasIndex("PostavshhikId");
+
+                    b.ToTable("DefectiveSupplies");
+                });
+
             modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Department", b =>
                 {
                     b.Property<int>("Id")
@@ -255,52 +348,62 @@ namespace InventoryOfEquipmentInAPolyclinic.Migrations
 
                     MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
 
-                    b.Property<int>("CabinetId")
-                        .HasColumnType("int")
-                        .HasColumnName("mesto_id");
-
-                    b.Property<DateTime>("CommissionDate")
+                    b.Property<DateTime?>("DataVvoda")
                         .HasColumnType("datetime(6)")
                         .HasColumnName("data_vvoda");
 
-                    b.Property<int>("EmployeeId")
+                    b.Property<DateTime?>("DataVypuska")
+                        .HasColumnType("datetime(6)")
+                        .HasColumnName("data_vypuska");
+
+                    b.Property<int?>("MestoId")
                         .HasColumnType("int")
-                        .HasColumnName("otvetstvennyj_id");
+                        .HasColumnName("mesto_id");
 
                     b.Property<string>("Model")
-                        .IsRequired()
                         .HasColumnType("longtext")
                         .HasColumnName("model");
 
-                    b.Property<string>("Name")
+                    b.Property<string>("Nazvanie")
                         .IsRequired()
                         .HasColumnType("longtext")
                         .HasColumnName("nazvanie");
 
-                    b.Property<DateTime>("ReleaseDate")
-                        .HasColumnType("datetime(6)")
-                        .HasColumnName("data_vypuska");
+                    b.Property<int?>("OtvetstvennyyId")
+                        .HasColumnType("int")
+                        .HasColumnName("otvetstvennyj_id");
 
-                    b.Property<string>("SerialNumber")
-                        .IsRequired()
+                    b.Property<int?>("ProizvoditelId")
+                        .HasColumnType("int")
+                        .HasColumnName("proizvoditel_id");
+
+                    b.Property<string>("SeriyniyNomer")
                         .HasColumnType("longtext")
                         .HasColumnName("serijnyj_nomer");
 
-                    b.Property<int>("ServiceLife")
+                    b.Property<int?>("SrokSluzhby")
                         .HasColumnType("int")
                         .HasColumnName("srok_sluzhby_let");
 
-                    b.Property<int>("StatusId")
+                    b.Property<int?>("StatusId")
                         .HasColumnType("int")
                         .HasColumnName("status_id");
 
+                    b.Property<int?>("TipId")
+                        .HasColumnType("int")
+                        .HasColumnName("tip_id");
+
                     b.HasKey("Id");
 
-                    b.HasIndex("CabinetId");
+                    b.HasIndex("MestoId");
 
-                    b.HasIndex("EmployeeId");
+                    b.HasIndex("OtvetstvennyyId");
+
+                    b.HasIndex("ProizvoditelId");
 
                     b.HasIndex("StatusId");
+
+                    b.HasIndex("TipId");
 
                     b.ToTable("oborudovanie");
                 });
@@ -341,6 +444,97 @@ namespace InventoryOfEquipmentInAPolyclinic.Migrations
                         });
                 });
 
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.EquipmentType", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Nazvanie")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("Opisanie")
+                        .HasColumnType("longtext");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("EquipmentTypes");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Nazvanie = "Диагностическое",
+                            Opisanie = "УЗИ, ЭКГ, МРТ"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Nazvanie = "Лабораторное",
+                            Opisanie = "Анализаторы, центрифуги"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Nazvanie = "Хирургическое",
+                            Opisanie = "Скальпели, аппараты ИВЛ"
+                        });
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Inventory", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("DataNachala")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime?>("DataOkonchaniya")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("Nomer")
+                        .HasColumnType("longtext");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Inventories");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.InventoryStatement", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<int>("InventarizaciyaId")
+                        .HasColumnType("int");
+
+                    b.Property<bool>("Nalichie")
+                        .HasColumnType("tinyint(1)");
+
+                    b.Property<int>("OborudovanieId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Primechanie")
+                        .HasColumnType("longtext");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("InventarizaciyaId");
+
+                    b.HasIndex("OborudovanieId");
+
+                    b.ToTable("InventoryStatements");
+                });
+
             modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Maintenance", b =>
                 {
                     b.Property<int>("Id")
@@ -377,6 +571,49 @@ namespace InventoryOfEquipmentInAPolyclinic.Migrations
                     b.HasIndex("EquipmentId");
 
                     b.ToTable("to_obsluzhivanie");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Manufacturer", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Kontakt")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("Nazvanie")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("Strana")
+                        .HasColumnType("longtext");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Manufacturers");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Nazvanie = "Mindray",
+                            Strana = "Китай"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Nazvanie = "SCHILLER",
+                            Strana = "Швейцария"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Nazvanie = "Omron",
+                            Strana = "Япония"
+                        });
                 });
 
             modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Position", b =>
@@ -417,6 +654,111 @@ namespace InventoryOfEquipmentInAPolyclinic.Migrations
                         {
                             Id = 4,
                             Name = "Главврач"
+                        });
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Repair", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("DataNachala")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<DateTime?>("DataOkonchaniya")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<int?>("IspolnitelId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("OborudovanieId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Opisanie")
+                        .HasColumnType("longtext");
+
+                    b.Property<decimal>("Stoimost")
+                        .HasColumnType("decimal(65,30)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("IspolnitelId");
+
+                    b.HasIndex("OborudovanieId");
+
+                    b.ToTable("Repairs");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Report", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("DataFormirovaniya")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("Parametry")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("PutKFailu")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("TipOtcheta")
+                        .HasColumnType("longtext");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Reports");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Supplier", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Adres")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("Email")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("Inn")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("Nazvanie")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("Telefon")
+                        .HasColumnType("longtext");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Suppliers");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Inn = "1901234567",
+                            Nazvanie = "ООО МедТехника",
+                            Telefon = "+7-900-000-00-01"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Inn = "1907654321",
+                            Nazvanie = "АО Медизделия",
+                            Telefon = "+7-900-000-00-02"
                         });
                 });
 
@@ -461,6 +803,64 @@ namespace InventoryOfEquipmentInAPolyclinic.Migrations
                         });
                 });
 
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.WarehouseItem", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<decimal>("Cena")
+                        .HasColumnType("decimal(65,30)");
+
+                    b.Property<int>("Kolichestvo")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Model")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("Nazvanie")
+                        .IsRequired()
+                        .HasColumnType("longtext");
+
+                    b.Property<int?>("PostavshhikId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("PostavshhikId");
+
+                    b.ToTable("WarehouseItems");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.WriteOff", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("DataSpisaniya")
+                        .HasColumnType("datetime(6)");
+
+                    b.Property<string>("Dokument")
+                        .HasColumnType("longtext");
+
+                    b.Property<int>("OborudovanieId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Prichina")
+                        .HasColumnType("longtext");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("OborudovanieId");
+
+                    b.ToTable("WriteOffs");
+                });
+
             modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Cabinet", b =>
                 {
                     b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Building", "Building")
@@ -470,6 +870,46 @@ namespace InventoryOfEquipmentInAPolyclinic.Migrations
                         .IsRequired();
 
                     b.Navigation("Building");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Consumable", b =>
+                {
+                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Supplier", "Postavshhik")
+                        .WithMany("Consumables")
+                        .HasForeignKey("PostavshhikId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.Navigation("Postavshhik");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Contract", b =>
+                {
+                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Supplier", "Postavshhik")
+                        .WithMany("Contracts")
+                        .HasForeignKey("PostavshhikId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Postavshhik");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.DefectiveSupply", b =>
+                {
+                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Equipment", "Oborudovanie")
+                        .WithMany("DefectiveSupplies")
+                        .HasForeignKey("OborudovanieId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Supplier", "Postavshhik")
+                        .WithMany("DefectiveSupplies")
+                        .HasForeignKey("PostavshhikId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Oborudovanie");
+
+                    b.Navigation("Postavshhik");
                 });
 
             modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Employee", b =>
@@ -493,29 +933,56 @@ namespace InventoryOfEquipmentInAPolyclinic.Migrations
 
             modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Equipment", b =>
                 {
-                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Cabinet", "Cabinet")
+                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Cabinet", "Mesto")
                         .WithMany("Equipments")
-                        .HasForeignKey("CabinetId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .HasForeignKey("MestoId");
 
-                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Employee", "Employee")
+                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Employee", "Otvetstvennyy")
                         .WithMany("Equipments")
-                        .HasForeignKey("EmployeeId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .HasForeignKey("OtvetstvennyyId");
+
+                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Manufacturer", "Proizvoditel")
+                        .WithMany("Equipments")
+                        .HasForeignKey("ProizvoditelId")
+                        .OnDelete(DeleteBehavior.Restrict);
 
                     b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.EquipmentStatus", "Status")
                         .WithMany("Equipments")
-                        .HasForeignKey("StatusId")
+                        .HasForeignKey("StatusId");
+
+                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.EquipmentType", "Tip")
+                        .WithMany("Equipments")
+                        .HasForeignKey("TipId")
+                        .OnDelete(DeleteBehavior.Restrict);
+
+                    b.Navigation("Mesto");
+
+                    b.Navigation("Otvetstvennyy");
+
+                    b.Navigation("Proizvoditel");
+
+                    b.Navigation("Status");
+
+                    b.Navigation("Tip");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.InventoryStatement", b =>
+                {
+                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Inventory", "Inventarizaciya")
+                        .WithMany("Statements")
+                        .HasForeignKey("InventarizaciyaId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.Navigation("Cabinet");
+                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Equipment", "Oborudovanie")
+                        .WithMany("InventoryStatements")
+                        .HasForeignKey("OborudovanieId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
 
-                    b.Navigation("Employee");
+                    b.Navigation("Inventarizaciya");
 
-                    b.Navigation("Status");
+                    b.Navigation("Oborudovanie");
                 });
 
             modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Maintenance", b =>
@@ -527,6 +994,45 @@ namespace InventoryOfEquipmentInAPolyclinic.Migrations
                         .IsRequired();
 
                     b.Navigation("Equipment");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Repair", b =>
+                {
+                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Employee", "Ispolnitel")
+                        .WithMany()
+                        .HasForeignKey("IspolnitelId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Equipment", "Oborudovanie")
+                        .WithMany("Remonty")
+                        .HasForeignKey("OborudovanieId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Ispolnitel");
+
+                    b.Navigation("Oborudovanie");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.WarehouseItem", b =>
+                {
+                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Supplier", "Postavshhik")
+                        .WithMany()
+                        .HasForeignKey("PostavshhikId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.Navigation("Postavshhik");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.WriteOff", b =>
+                {
+                    b.HasOne("InventoryOfEquipmentInAPolyclinic.Models.Equipment", "Oborudovanie")
+                        .WithMany("WriteOffs")
+                        .HasForeignKey("OborudovanieId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Oborudovanie");
                 });
 
             modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Building", b =>
@@ -551,7 +1057,15 @@ namespace InventoryOfEquipmentInAPolyclinic.Migrations
 
             modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Equipment", b =>
                 {
+                    b.Navigation("DefectiveSupplies");
+
+                    b.Navigation("InventoryStatements");
+
                     b.Navigation("Maintenances");
+
+                    b.Navigation("Remonty");
+
+                    b.Navigation("WriteOffs");
                 });
 
             modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.EquipmentStatus", b =>
@@ -559,9 +1073,33 @@ namespace InventoryOfEquipmentInAPolyclinic.Migrations
                     b.Navigation("Equipments");
                 });
 
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.EquipmentType", b =>
+                {
+                    b.Navigation("Equipments");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Inventory", b =>
+                {
+                    b.Navigation("Statements");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Manufacturer", b =>
+                {
+                    b.Navigation("Equipments");
+                });
+
             modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Position", b =>
                 {
                     b.Navigation("Employees");
+                });
+
+            modelBuilder.Entity("InventoryOfEquipmentInAPolyclinic.Models.Supplier", b =>
+                {
+                    b.Navigation("Consumables");
+
+                    b.Navigation("Contracts");
+
+                    b.Navigation("DefectiveSupplies");
                 });
 #pragma warning restore 612, 618
         }

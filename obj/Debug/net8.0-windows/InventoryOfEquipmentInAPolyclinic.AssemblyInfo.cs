@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InventoryOfEquipmentInAPolyclinic")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c3f93a1cb813225a886f191023bbbd49b7c02463")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9408a2a7bbd5809450c2afbc2106c26b31f4fe9b")]
 [assembly: System.Reflection.AssemblyProductAttribute("InventoryOfEquipmentInAPolyclinic")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InventoryOfEquipmentInAPolyclinic")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -2,23 +2,21 @@
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Threading.Tasks;
 using System.Windows;
-using System.Windows.Input;
 using ClosedXML.Excel;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using InventoryOfEquipmentInAPolyclinic.Models;
 using InventoryOfEquipmentInAPolyclinic.Services;
 using InventoryOfEquipmentInAPolyclinic.Services.Data;
-using QuestPDF.Fluent;
-using QuestPDF.Helpers;
-using QuestPDF.Infrastructure;
 using LiveChartsCore;
 using LiveChartsCore.SkiaSharpView;
 using LiveChartsCore.SkiaSharpView.Painting;
+using Microsoft.EntityFrameworkCore;
+using QuestPDF.Fluent;
+using QuestPDF.Helpers;
+using QuestPDF.Infrastructure;
 using SkiaSharp;
 
 namespace InventoryOfEquipmentInAPolyclinic.ViewModels
@@ -103,6 +101,20 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
         [ObservableProperty] private DateTime _newMaintenanceDate = DateTime.Now;
         [ObservableProperty] private string _newMaintenanceComment = string.Empty;
 
+        [ObservableProperty] private ObservableCollection<Supplier> _suppliers = new();
+        [ObservableProperty] private Supplier? _selectedSupplier;
+        [ObservableProperty] private string _newSupplierName = string.Empty;
+        [ObservableProperty] private string _newSupplierInn = string.Empty;
+
+        public SuppliersViewModel SuppliersVm { get; }
+
+        public ContractsViewModel ContractsVm { get; }
+        public RepairsViewModel RepairsVm { get; }
+        public ConsumablesViewModel ConsumablesVm { get; }
+        public WarehouseViewModel WarehouseVm { get; }
+        public WriteOffsViewModel WriteOffsVm { get; }
+        public InventoryViewModel InventoryVm { get; }
+
         // Конструктор для XAML (создает свой контекст)
         public MainViewModel() : this(new AppDbContext())
         {
@@ -125,6 +137,16 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
             CabinetXAxes = Array.Empty<Axis>();
 
             AuditLogs = new ObservableCollection<AuditLog>();
+
+            SuppliersVm = new SuppliersViewModel(db);
+
+            // Создаём экраны для остальных таблиц; данные они загружают сами
+            ContractsVm = new ContractsViewModel(db);
+            RepairsVm = new RepairsViewModel(db);
+            ConsumablesVm = new ConsumablesViewModel(db);
+            WarehouseVm = new WarehouseViewModel(db);
+            WriteOffsVm = new WriteOffsViewModel(db);
+            InventoryVm = new InventoryViewModel(db);
 
             if (App.CurrentUser != null)
             {
@@ -149,68 +171,80 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
         {
             try
             {
-                // Загружаем справочники для ComboBox
-                var statuses = await Task.Run(() => _db.Statuses.ToList());
-                var cabinets = await Task.Run(() => _db.Cabinets.ToList());
-                var employees = await Task.Run(() => _db.Employees.ToList());
-                var positions = await Task.Run(() => _db.Positions.ToList());
-                var departments = await Task.Run(() => _db.Departments.ToList());
-                var logs = await Task.Run(() => _db.AuditLogs.OrderByDescending(l => l.Timestamp).Take(100).ToList());
+                var data = await _db.RunSerializedAsync(async () =>
+                {
+                    // Загружаем справочники для ComboBox
+                    var statuses = await _db.Statuses.ToListAsync();
+                    var cabinets = await _db.Cabinets.ToListAsync();
+                    var employees = await _db.Employees.ToListAsync();
+                    var positions = await _db.Positions.ToListAsync();
+                    var departments = await _db.Departments.ToListAsync();
+                    var logs = await _db.AuditLogs
+                        .OrderByDescending(l => l.Timestamp)
+                        .Take(100)
+                        .ToListAsync();
 
-                Positions.Clear(); foreach (var p in positions) Positions.Add(p);
-                Departments.Clear(); foreach (var d in departments) Departments.Add(d);
+                    // Загружаем ТО только для выбранного оборудования
+                    var selectedEquipmentId = SelectedEquipment?.Id;
+                    var maintenances = selectedEquipmentId == null
+                        ? new List<Maintenance>()
+                        : await _db.Maintenances
+                            .Where(m => m.EquipmentId == selectedEquipmentId)
+                            .OrderByDescending(m => m.DateTo)
+                            .ToListAsync();
 
-                Statuses.Clear(); foreach (var s in statuses) Statuses.Add(s);
-                Cabinets.Clear(); foreach (var c in cabinets) Cabinets.Add(c);
-                Employees.Clear(); foreach (var e in employees) Employees.Add(e);
+                    // Загружаем само оборудование с "JOIN"
+                    var equipments = await _db.Equipments
+                        .Select(eq => new EquipmentDisplay
+                        {
+                            Id = eq.Id,
+                            Name = eq.Nazvanie,                    
+                            Model = eq.Model ?? string.Empty,
+                            SerialNumber = eq.SeriyniyNomer,       
+                            StatusName = _db.Statuses.Where(s => s.Id == eq.StatusId).Select(s => s.Name).FirstOrDefault() ?? string.Empty,
+                            CabinetName = _db.Cabinets.Where(c => c.Id == eq.MestoId).Select(c => c.Name).FirstOrDefault() ?? string.Empty, 
+                            EmployeeName = _db.Employees.Where(emp => emp.Id == eq.OtvetstvennyyId).Select(emp => emp.FullName).FirstOrDefault() ?? string.Empty,
+                            OriginalEquipment = eq,
+                            CommissionDate = eq.DataVvoda ?? DateTime.Now,
+                            ServiceLife = eq.SrokSluzhby ?? 5             
+                        })
+                        .ToListAsync();
+
+                    return new
+                    {
+                        statuses,
+                        cabinets,
+                        employees,
+                        positions,
+                        departments,
+                        logs,
+                        maintenances,
+                        equipments
+                    };
+                });
+
+                // Работа с ObservableCollection — только в UI-потоке (после await возвращаемся в него)
+                Positions.Clear(); foreach (var p in data.positions) Positions.Add(p);
+                Departments.Clear(); foreach (var d in data.departments) Departments.Add(d);
+
+                Statuses.Clear(); foreach (var s in data.statuses) Statuses.Add(s);
+                Cabinets.Clear(); foreach (var c in data.cabinets) Cabinets.Add(c);
+                Employees.Clear(); foreach (var e in data.employees) Employees.Add(e);
 
                 AuditLogs.Clear();
+                foreach (var log in data.logs) AuditLogs.Add(log);
 
-                foreach (var log in logs) AuditLogs.Add(log);
+                Maintenances.Clear();
+                foreach (var item in data.maintenances) Maintenances.Add(item);
 
                 // Устанавливаем значения по умолчанию (первый элемент)
                 SelectedStatus = Statuses.FirstOrDefault();
                 SelectedCabinet = Cabinets.FirstOrDefault();
                 SelectedEmployee = Employees.FirstOrDefault();
 
-                // Загружаем ТО только для выбранного оборудования
-                if (SelectedEquipment != null)
-                {
-                    var toData = await Task.Run(() =>
-                        _db.Maintenances
-                           .Where(m => m.EquipmentId == SelectedEquipment.Id)
-                           .OrderByDescending(m => m.DateTo)
-                           .ToList());
+                _allEquipments = data.equipments;
 
-                    Maintenances.Clear();
-                    foreach (var item in toData) Maintenances.Add(item);
-                }
-
-                // Загружаем само оборудование с "JOIN"
-                var equipments = await Task.Run(() =>
-                    _db.Equipments
-                       .Select(eq => new EquipmentDisplay
-                       {
-                           Id = eq.Id,
-                           Name = eq.Name,
-                           Model = eq.Model,
-                           SerialNumber = eq.SerialNumber,
-                           StatusName = _db.Statuses.Where(s => s.Id == eq.StatusId).Select(s => s.Name).FirstOrDefault(),
-                           CabinetName = _db.Cabinets.Where(c => c.Id == eq.CabinetId).Select(c => c.Name).FirstOrDefault(),
-                           EmployeeName = _db.Employees.Where(emp => emp.Id == eq.EmployeeId).Select(emp => emp.FullName).FirstOrDefault(),
-                           OriginalEquipment = eq,
-                           CommissionDate = eq.CommissionDate,
-                           ServiceLife = eq.ServiceLife
-                       }).ToList()
-                );
-
-                _allEquipments = equipments;
                 FilterEquipments();
-                UpdateStatistics();
-                UpdateCharts();
-
-                EquipmentsDisplay.Clear();
-                foreach (var item in equipments) EquipmentsDisplay.Add(item);
             }
             catch (Exception ex)
             {
@@ -224,12 +258,12 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
             var filtered = string.IsNullOrWhiteSpace(SearchText)
                 ? _allEquipments
                 : _allEquipments.Where(e =>
-                    e.Name.Contains(SearchText, StringComparison.OrdinalIgnoreCase) ||
-                    e.Model.Contains(SearchText, StringComparison.OrdinalIgnoreCase) ||
-                    e.SerialNumber.Contains(SearchText, StringComparison.OrdinalIgnoreCase) ||
-                    e.EmployeeName.Contains(SearchText, StringComparison.OrdinalIgnoreCase) || // Поиск по ФИО
-                    e.CabinetName.Contains(SearchText, StringComparison.OrdinalIgnoreCase) ||  // Поиск по кабинету
-                    e.StatusName.Contains(SearchText, StringComparison.OrdinalIgnoreCase)      // Поиск по статусу
+                    (e.Name?.Contains(SearchText, StringComparison.OrdinalIgnoreCase) ?? false) ||
+                    (e.Model?.Contains(SearchText, StringComparison.OrdinalIgnoreCase) ?? false) ||
+                    (e.SerialNumber?.Contains(SearchText, StringComparison.OrdinalIgnoreCase) ?? false) ||
+                    (e.EmployeeName?.Contains(SearchText, StringComparison.OrdinalIgnoreCase) ?? false) ||
+                    (e.CabinetName?.Contains(SearchText, StringComparison.OrdinalIgnoreCase) ?? false) ||
+                    (e.StatusName?.Contains(SearchText, StringComparison.OrdinalIgnoreCase) ?? false)
                     ).ToList();
 
             foreach (var item in filtered)
@@ -251,7 +285,6 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
 
         private void UpdateCharts()
         {
-            // Группируем данные
             var statusGroups = _allEquipments
                 .GroupBy(e => e.StatusName)
                 .Select(g => new { Name = g.Key, Count = g.Count() })
@@ -264,10 +297,8 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
                 .Take(5)
                 .ToList();
 
-            // Обновляем UI-поток
             System.Windows.Application.Current.Dispatcher.Invoke(() =>
             {
-                // Круговая диаграмма
                 StatusSeries = statusGroups.Select(g => (ISeries)new PieSeries<int>
                 {
                     Values = new[] { g.Count },
@@ -277,20 +308,19 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
                     DataLabelsPosition = LiveChartsCore.Measure.PolarLabelsPosition.Middle
                 }).ToArray();
 
-                // Столбчатая диаграмма
                 CabinetSeries = new ISeries[]
                 {
-                new ColumnSeries<int>
+                    new ColumnSeries<int>
                     {
                         Values = cabinetGroups.Select(g => g.Count).ToArray(),
-                        Fill = new SolidColorPaint(new SKColor(52, 152, 219)), // Синий
+                        Fill = new SolidColorPaint(new SKColor(52, 152, 219)),
                         Name = "Оборудование"
                     }
                 };
 
                 CabinetXAxes = new[]
                 {
-                new Axis
+                    new Axis
                     {
                         Labels = cabinetGroups.Select(g => g.Name).ToArray(),
                         LabelsRotation = 15,
@@ -298,6 +328,50 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
                     }
                 };
             });
+        }
+
+        [RelayCommand]
+        private async Task LoadSuppliersAsync()
+        {
+            var list = await _db.RunSerializedAsync(() => _db.Suppliers.ToListAsync());
+            Suppliers = new ObservableCollection<Supplier>(list);
+        }
+
+        [RelayCommand]
+        private async Task AddSupplierAsync()
+        {
+            if (string.IsNullOrWhiteSpace(NewSupplierName)) return;
+            var s = new Supplier { Nazvanie = NewSupplierName, Inn = NewSupplierInn };
+
+            await _db.RunSerializedAsync(async () =>
+            {
+                _db.Suppliers.Add(s);
+                await _db.SaveChangesAsync();
+            });
+
+            Suppliers.Add(s);
+            NewSupplierName = NewSupplierInn = string.Empty;
+        }
+
+        [RelayCommand]
+        private async Task UpdateSupplierAsync()
+        {
+            if (SelectedSupplier == null) return;
+            await _db.RunSerializedAsync(() => _db.SaveChangesAsync());
+        }
+
+        [RelayCommand]
+        private async Task DeleteSupplierAsync()
+        {
+            if (SelectedSupplier == null) return;
+
+            await _db.RunSerializedAsync(async () =>
+            {
+                _db.Suppliers.Remove(SelectedSupplier);
+                await _db.SaveChangesAsync();
+            });
+
+            Suppliers.Remove(SelectedSupplier);
         }
 
         public void ShowToast(string message)
@@ -315,13 +389,17 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
 
             try
             {
-                SelectedEquipment.OriginalEquipment.StatusId = SelectedEquipmentStatus.Id;
-                await _db.SaveChangesAsync();
+                var original = SelectedEquipment.OriginalEquipment;
+                if (original == null) return;
 
-                // Обновляем отображение
+                await _db.RunSerializedAsync(async () =>
+                {
+                    original.StatusId = SelectedEquipmentStatus.Id;
+                    await _db.SaveChangesAsync();
+                });
+
                 SelectedEquipment.StatusName = SelectedEquipmentStatus.Name;
 
-                // Обновляем цвет в таблице (для триггеров)
                 OnPropertyChanged(nameof(SelectedEquipment));
 
                 ShowToast($"Статус изменен на '{SelectedEquipmentStatus.Name}'");
@@ -347,28 +425,30 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
             {
                 var newItem = new Equipment
                 {
-                    Name = NewName,
+                    Nazvanie = NewName,
                     Model = NewModel,
-                    StatusId = SelectedStatus.Id,     // Берем ID из выбранного ComboBox
-                    CabinetId = SelectedCabinet.Id,
-                    EmployeeId = SelectedEmployee.Id,
-                    ReleaseDate = DateTime.Now,
-                    CommissionDate = DateTime.Now,
-                    ServiceLife = 5,
-                    SerialNumber = "SN-" + Guid.NewGuid().ToString().Substring(0, 8).ToUpper()
+                    StatusId = SelectedStatus.Id,
+                    MestoId = SelectedCabinet.Id,
+                    OtvetstvennyyId = SelectedEmployee.Id,
+                    DataVypuska = DateTime.Now,
+                    DataVvoda = DateTime.Now,
+                    SrokSluzhby = 5,
+                    SeriyniyNomer = "SN-" + Guid.NewGuid().ToString().Substring(0, 8).ToUpper()
                 };
 
-                _db.Equipments.Add(newItem);
-                _db.AuditLogs.Add(new AuditLog
+                await _db.RunSerializedAsync(async () =>
                 {
-                    Username = App.CurrentUser?.Username ?? "Unknown",
-                    Action = "Добавление",
-                    Details = $"Добавлено оборудование: {NewName} ({NewModel})"
+                    _db.Equipments.Add(newItem);
+                    _db.AuditLogs.Add(new AuditLog
+                    {
+                        Username = App.CurrentUser?.Username ?? "Unknown",
+                        Action = "Добавление",
+                        Details = $"Добавлено оборудование: {NewName} ({NewModel})"
+                    });
+                    await _db.SaveChangesAsync();
                 });
-                await _db.SaveChangesAsync();
                 ShowToast("Оборудование успешно добавлено!!!");
 
-                // Очищаем поля и перезагружаем таблицу
                 NewName = string.Empty;
                 NewModel = string.Empty;
                 await LoadDataAsync();
@@ -396,14 +476,21 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
             {
                 try
                 {
-                    _db.Equipments.Remove(SelectedEquipment.OriginalEquipment);
-                    _db.AuditLogs.Add(new AuditLog
+                    var original = SelectedEquipment.OriginalEquipment;
+                    if (original == null) return;
+
+                    await _db.RunSerializedAsync(async () =>
                     {
-                        Username = App.CurrentUser?.Username ?? "Unknown",
-                        Action = "Удаление",
-                        Details = $"Удалено оборудование: {SelectedEquipment.Name} ({SelectedEquipment.Model})"
+                        _db.Equipments.Remove(original);
+                        _db.AuditLogs.Add(new AuditLog
+                        {
+                            Username = App.CurrentUser?.Username ?? "Unknown",
+                            Action = "Удаление",
+                            Details = $"Удалено оборудование: {SelectedEquipment.Name} ({SelectedEquipment.Model})"
+                        });
+                        await _db.SaveChangesAsync();
                     });
-                    await _db.SaveChangesAsync();
+
                     await LoadDataAsync();
                     ShowToast("Оборудование удалено!!!");
                 }
@@ -424,26 +511,33 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
         {
             try
             {
-                // Проходим по всем отображаемым элементам и синхронизируем с оригиналом
+                // Валидация выполняется до обращения к БД, чтобы не держать блокировку
                 foreach (var displayItem in EquipmentsDisplay)
                 {
-                    if (displayItem.OriginalEquipment != null)
+                    if (displayItem.OriginalEquipment != null && string.IsNullOrWhiteSpace(displayItem.Name))
                     {
-                        if (string.IsNullOrWhiteSpace(displayItem.Name))
-                        {
-                            System.Windows.MessageBox.Show("Название оборудования не может быть пустым!", "Ошибка валидации", MessageBoxButton.OK, MessageBoxImage.Warning);
-                            // Перезагружаем данные, чтобы откатить пустую строку в таблице
-                            await LoadDataAsync();
-                            return;
-                        }
-                        // Обновляем реальные поля в сущности БД
-                        displayItem.OriginalEquipment.Name = displayItem.Name;
-                        displayItem.OriginalEquipment.Model = displayItem.Model;
-                        displayItem.OriginalEquipment.SerialNumber = displayItem.SerialNumber;
+                        System.Windows.MessageBox.Show("Название оборудования не может быть пустым!", "Ошибка валидации", MessageBoxButton.OK, MessageBoxImage.Warning);
+                        // LoadDataAsync вызывается вне очереди, иначе была бы взаимоблокировка
+                        await LoadDataAsync();
+                        return;
                     }
                 }
 
-                await _db.SaveChangesAsync();
+                await _db.RunSerializedAsync(async () =>
+                {
+                    foreach (var displayItem in EquipmentsDisplay)
+                    {
+                        if (displayItem.OriginalEquipment != null)
+                        {
+                            // Обновляем новые поля
+                            displayItem.OriginalEquipment.Nazvanie = displayItem.Name;
+                            displayItem.OriginalEquipment.Model = displayItem.Model;
+                            displayItem.OriginalEquipment.SeriyniyNomer = displayItem.SerialNumber;
+                        }
+                    }
+
+                    await _db.SaveChangesAsync();
+                });
             }
             catch (Exception ex)
             {
@@ -459,7 +553,6 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
                 using var workbook = new XLWorkbook();
                 var worksheet = workbook.Worksheets.Add("Оборудование");
 
-                // Заголовки
                 worksheet.Cell(1, 1).Value = "ID";
                 worksheet.Cell(1, 2).Value = "Название";
                 worksheet.Cell(1, 3).Value = "Модель";
@@ -468,7 +561,6 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
                 worksheet.Cell(1, 6).Value = "Кабинет";
                 worksheet.Cell(1, 7).Value = "Сотрудник";
 
-                // Данные
                 for (int i = 0; i < _allEquipments.Count; i++)
                 {
                     var item = _allEquipments[i];
@@ -507,7 +599,7 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
                 }
 
                 QuestPDF.Settings.License = LicenseType.Community;
-                                
+
                 string filePath = System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Desktop), "Оборудование.pdf");
 
                 Document.Create(container =>
@@ -524,14 +616,13 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
                         {
                             table.ColumnsDefinition(columns =>
                             {
-                                columns.ConstantColumn(30); // ID
-                                columns.RelativeColumn();   // Название
-                                columns.RelativeColumn();   // Модель
-                                columns.RelativeColumn();   // SN
-                                columns.RelativeColumn();   // Статус
+                                columns.ConstantColumn(30);
+                                columns.RelativeColumn();
+                                columns.RelativeColumn();
+                                columns.RelativeColumn();
+                                columns.RelativeColumn();
                             });
 
-                            // Шапка таблицы
                             table.Header(header =>
                             {
                                 header.Cell().Background(Colors.Grey.Lighten2).Padding(5).Text("ID").Bold();
@@ -541,7 +632,6 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
                                 header.Cell().Background(Colors.Grey.Lighten2).Padding(5).Text("Статус").Bold();
                             });
 
-                            // Строки
                             foreach (var item in _allEquipments)
                             {
                                 table.Cell().BorderBottom(1).BorderColor(Colors.Grey.Lighten3).Padding(5).Text(item.Id.ToString());
@@ -574,10 +664,13 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
                 CabinetNumber = NewCabinetNumber,
             };
 
-            _db.Cabinets.Add(newCab);
-            await _db.SaveChangesAsync();
+            await _db.RunSerializedAsync(async () =>
+            {
+                _db.Cabinets.Add(newCab);
+                await _db.SaveChangesAsync();
+            });
 
-            Cabinets.Add(newCab); // Обновляем список
+            Cabinets.Add(newCab);
             NewCabinetName = string.Empty;
             NewCabinetNumber = string.Empty;
         }
@@ -598,8 +691,11 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
                 DepartmentId = SelectedDepartment.Id
             };
 
-            _db.Employees.Add(newEmp);
-            await _db.SaveChangesAsync();
+            await _db.RunSerializedAsync(async () =>
+            {
+                _db.Employees.Add(newEmp);
+                await _db.SaveChangesAsync();
+            });
 
             Employees.Add(newEmp);
             NewEmployeeName = string.Empty;
@@ -655,7 +751,7 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
                     try
                     {
                         BackupService.RestoreBackup(dialog.FileName);
-                        await LoadDataAsync(); // Перезагружаем интерфейс
+                        await LoadDataAsync();
                         ShowToast("База данных успешно восстановлена!");
                     }
                     catch (Exception ex)
@@ -689,63 +785,62 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
                 int errorCount = 0;
 
                 using var workbook = new XLWorkbook(dialog.FileName);
-                var worksheet = workbook.Worksheet(1); // Берем первый лист
-                var rows = worksheet.RangeUsed().RowsUsed().Skip(1); // Пропускаем первую строку (заголовки)
+                var worksheet = workbook.Worksheet(1);
+                var rows = worksheet.RangeUsed().RowsUsed().Skip(1);
 
-                foreach (var row in rows)
+                await _db.RunSerializedAsync(async () =>
                 {
-                    try
+                    foreach (var row in rows)
                     {
-                        // Читаем данные из ячеек
-                        string name = row.Cell(1).GetString();
-                        string model = row.Cell(2).GetString();
-                        string serial = row.Cell(3).GetString();
-
-                        if (string.IsNullOrWhiteSpace(name)) continue; // Пропускаем пустые строки
-
-                        // Парсим числа и даты (с защитой от ошибок)
-                        int statusId = row.Cell(4).TryGetValue<int>(out var s) ? s : 1;
-                        int cabinetId = row.Cell(5).TryGetValue<int>(out var c) ? c : 1;
-                        int employeeId = row.Cell(6).TryGetValue<int>(out var e) ? e : 1;
-
-                        DateTime commissionDate = row.Cell(7).TryGetValue<DateTime>(out var d) ? d : DateTime.Now;
-                        int serviceLife = row.Cell(8).TryGetValue<int>(out var l) ? l : 5;
-
-                        // Создаем новую запись
-                        var newEquipment = new Equipment
+                        try
                         {
-                            Name = name,
-                            Model = model,
-                            SerialNumber = serial,
-                            StatusId = statusId,
-                            CabinetId = cabinetId,
-                            EmployeeId = employeeId,
-                            CommissionDate = commissionDate,
-                            ReleaseDate = commissionDate, // Упрощаем, ставим ту же дату
-                            ServiceLife = serviceLife
-                        };
+                            string name = row.Cell(1).GetString();
+                            string model = row.Cell(2).GetString();
+                            string serial = row.Cell(3).GetString();
 
-                        _db.Equipments.Add(newEquipment);
-                        successCount++;
+                            if (string.IsNullOrWhiteSpace(name)) continue;
+
+                            int statusId = row.Cell(4).TryGetValue<int>(out var s) ? s : 1;
+                            int cabinetId = row.Cell(5).TryGetValue<int>(out var c) ? c : 1;
+                            int employeeId = row.Cell(6).TryGetValue<int>(out var e) ? e : 1;
+                            DateTime commissionDate = row.Cell(7).TryGetValue<DateTime>(out var d) ? d : DateTime.Now;
+                            int serviceLife = row.Cell(8).TryGetValue<int>(out var l) ? l : 5;
+
+                            var newEquipment = new Equipment
+                            {
+                                Nazvanie = name,
+                                Model = model,
+                                SeriyniyNomer = serial,
+                                StatusId = statusId,
+                                MestoId = cabinetId,
+                                OtvetstvennyyId = employeeId,
+                                DataVvoda = commissionDate,
+                                DataVypuska = commissionDate,
+                                SrokSluzhby = serviceLife
+                            };
+
+                            _db.Equipments.Add(newEquipment);
+                            successCount++;
+                        }
+                        catch
+                        {
+                            errorCount++;
+                        }
                     }
-                    catch
+
+                    await _db.SaveChangesAsync();
+
+                    _db.AuditLogs.Add(new AuditLog
                     {
-                        errorCount++; // Если строка битая, пропускаем её
-                    }
-                }
+                        Username = App.CurrentUser?.Username ?? "Unknown",
+                        Action = "Импорт",
+                        Details = $"Импортировано из Excel: {successCount} записей. Ошибок: {errorCount}"
+                    });
+                    await _db.SaveChangesAsync();
+                }); // конец RunSerializedAsync
 
-                await _db.SaveChangesAsync();
-
-                // Записываем в лог
-                _db.AuditLogs.Add(new AuditLog
-                {
-                    Username = App.CurrentUser?.Username ?? "Unknown",
-                    Action = "Импорт",
-                    Details = $"Импортировано из Excel: {successCount} записей. Ошибок: {errorCount}"
-                });
-                await _db.SaveChangesAsync();
-
-                await LoadDataAsync(); // Обновляем таблицу
+                // Обновление UI — уже после освобождения блокировки контекста
+                await LoadDataAsync();
                 ShowToast($"Импорт завершен! Добавлено: {successCount}. Ошибок: {errorCount}");
             }
             catch (Exception ex)
@@ -794,15 +889,18 @@ namespace InventoryOfEquipmentInAPolyclinic.ViewModels
             {
                 EquipmentId = SelectedEquipment.Id,
                 DateTo = NewMaintenanceDate,
-                DateNext = NewMaintenanceDate.AddMonths(6), // Например, следующее через 6 мес
+                DateNext = NewMaintenanceDate.AddMonths(6),
                 Type = NewMaintenanceType,
                 Comment = NewMaintenanceComment
             };
 
-            _db.Maintenances.Add(newTo);
-            await _db.SaveChangesAsync();
+            await _db.RunSerializedAsync(async () =>
+            {
+                _db.Maintenances.Add(newTo);
+                await _db.SaveChangesAsync();
+            });
 
-            Maintenances.Insert(0, newTo); // Добавляем в начало списка
+            Maintenances.Insert(0, newTo);
             NewMaintenanceComment = string.Empty;
             ShowToast("Запись о ТО добавлена!!!");
         }

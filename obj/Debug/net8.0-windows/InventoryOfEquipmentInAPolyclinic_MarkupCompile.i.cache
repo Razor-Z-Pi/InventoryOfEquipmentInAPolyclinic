@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
 D:\Проекты\InventoryOfEquipmentInAPolyclinic\App.xaml
-7-571751264
+14-879004068
 
-33506928346
+59-1898129747
 239-136649306
-LoginWindow.xaml;MainWindow.xaml;SettingsWindow.xaml;Views\DictionariesView.xaml;Views\EquipmentView.xaml;Views\LogView.xaml;Views\StatisticsView.xaml;
+LoginWindow.xaml;MainWindow.xaml;SettingsWindow.xaml;Views\ConsumablesView.xaml;Views\ContractsView.xaml;Views\DictionariesView.xaml;Views\EquipmentView.xaml;Views\InventoryView.xaml;Views\LogView.xaml;Views\RepairsView.xaml;Views\StatisticsView.xaml;Views\SuppliersView.xaml;Views\WarehouseView.xaml;Views\WriteOffsView.xaml;
 
 False
 
